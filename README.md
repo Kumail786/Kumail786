@@ -1,57 +1,22 @@
-# 👋 Hey, I’m Kumail
+# Kumail Raza
 
-I’m a developer and AI enthusiast passionate about building intelligent systems that create real-world impact.  
-My work revolves around exploring the latest in artificial intelligence, automation, and machine learning, and turning those ideas into practical, usable tools.  
+Senior AI engineer. I build production LLM agents and the systems around them: tool calling, RAG, guardrails, and evaluation that decides whether a change ships. Seven years in software, full-stack in Python, TypeScript and Next.js on AWS. Remote from Karachi, Pakistan, with a full EU workday and about 6 hours of US overlap.
 
-I believe in **learning in public** — sharing knowledge, experiments, and insights so that others can benefit from the journey.
+## What I work on
 
----
+- **Agents in production.** Multi-tenant agent platforms on AWS Bedrock (Claude) with AG2 and LangGraph, Pinecone retrieval and SSE streaming.
+- **Evaluation before launch.** I ported a customer-support agent from Mastra to AG2 and gated the launch with a replay of 2,745 production conversations. Self-resolution (no human handoff) went from 76.1% to 96.4%.
+- **Full-stack delivery.** FastAPI and Node back ends, React and Next.js front ends, AWS CDK infrastructure and migration-gated CI/CD.
 
-## 🚀 Current Focus
+## Open source
 
-- 🧠 **Agentic AI Applications** — exploring autonomous agents, orchestration frameworks, and AI reasoning systems.  
-- 🔍 **AI Research Interests** — multi-agent collaboration, language model optimization, and applied AI for knowledge discovery.  
-- 📚 **Lifelong Learning** — constantly diving into new research papers, frameworks, and approaches to push my understanding forward.  
+- **[pqcheckup](https://github.com/Kumail786/pqcheckup)**: post-quantum readiness scanner for websites, SSH and code. CLI, GitHub Action, hosted app at [pqcheckup.com](https://pqcheckup.com) and an MCP server. On [PyPI](https://pypi.org/project/pqcheckup/).
+- **[jarvis](https://github.com/Kumail786/jarvis)**: a general-purpose AI operator for macOS that drives real apps and the browser.
 
----
+## Stack
 
-## 🛠️ Tech Stack & Tools
+Python · TypeScript · FastAPI · Node.js · React · Next.js · AWS (Bedrock, CDK, ECS Fargate, Lambda, RDS, Cognito) · AG2 · LangGraph · MCP · PostgreSQL · Supabase · Redis · Pinecone
 
-**Languages & Frameworks**  
-`Python` `PyTorch` `TensorFlow` `LangChain` `Transformers` `AutoGen`
+## Contact
 
-**AI/ML Tools**  
-`Hugging Face` `OpenAI API` `LlamaIndex` `LoRA Fine-Tuning` `Prompt Engineering`
-
-**Other Skills**  
-`Git/GitHub` `REST APIs` `Docker` `LaTeX` `Data Visualization`
-
----
-
-## 📈 What I’m Working On
-
-- Experimenting with **multi-agent AI systems** for research and automation tasks.  
-- Prototyping tools for faster **data processing and model evaluation**.  
-- Building a foundation for **long-term research contributions** in AI and ML.  
-- Growing my **open-source portfolio** with reusable code and frameworks.  
-
----
-
-## 💡 Philosophy
-
-I approach AI as a combination of **science, engineering, and creativity**:  
-- **Science** — grounding ideas in research, experiments, and measurable results.  
-- **Engineering** — building robust systems that work in real-world conditions.  
-- **Creativity** — thinking beyond the obvious to imagine entirely new possibilities.  
-
-I aim to stay curious, keep experimenting, and contribute to the global AI community.
-
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/kumail-raza-rawjani/)
-
----
-
-*"Technology moves fast — the best way to keep up is to keep building."*
+[LinkedIn](https://www.linkedin.com/in/kumail-raza-rawjani/) · [Portfolio](https://kumail-portfolio-three.vercel.app) · kumailrawjani900@gmail.com
