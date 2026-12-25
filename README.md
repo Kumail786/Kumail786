@@ -10,7 +10,7 @@ Senior AI engineer. I build production LLM agents and the systems around them: t
 
 ## Open source
 
-- **[evalgate](https://github.com/Kumail786/evalgate)**: eval harness and CI regression gate for LLM agents. A single-run gate caught 1 of 10 injected regressions; a 3-run permutation gate caught 7 of 10 with 0 false alarms. Judge calibrated on 200 human-labelled MT-Bench items (kappa 0.60).
+- **[evalgate](https://github.com/Kumail786/evalgate)**: a quality check that blocks AI updates which got worse. Worked out across 1.4 million simulated releases how many test runs a team needs to catch a quality drop; in real runs it caught 7 of 10 with no false alarms. AI grader checked against 4,600+ human judgments.
 - **[support-agent-bench](https://github.com/Kumail786/support-agent-bench)**: customer-support agent with guardrails and human handoff on Sierra's tau2-bench. The benchmark caught a consent-check bug in my own guardrail; includes a pilot on where pre-launch conversation replay goes wrong.
 - **[mcp-guard](https://github.com/Kumail786/mcp-guard)**: policy proxy for MCP tool calls (permission tiers, human approval, argument rules, audit log, injection screening). Stopped 22 of 30 harmful actions from a fully fooled agent at about 1 ms overhead per call.
 - **[llm-gateway-bench](https://github.com/Kumail786/llm-gateway-bench)**: streaming LLM gateway with routing, fallback, caching, rate limits and idempotency. 1,051,296 requests in a 3-hour soak with 10% upstream faults: 99.98% served, zero double billing; 4 workers add 10.3 ms p99 at 1,000 concurrent streams.
