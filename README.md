@@ -10,6 +10,9 @@ Senior AI engineer. I build production LLM agents and the systems around them: t
 
 ## Open source
 
+- **[evalgate](https://github.com/Kumail786/evalgate)**: eval harness and CI regression gate for LLM agents. A single-run gate caught 1 of 10 injected regressions; a 3-run permutation gate caught 7 of 10 with 0 false alarms. Judge calibrated on 200 human-labelled MT-Bench items (kappa 0.60).
+- **[support-agent-bench](https://github.com/Kumail786/support-agent-bench)**: customer-support agent with guardrails and human handoff on Sierra's tau2-bench. The benchmark caught a consent-check bug in my own guardrail; includes a pilot on where pre-launch conversation replay goes wrong.
+- **[mcp-guard](https://github.com/Kumail786/mcp-guard)**: policy proxy for MCP tool calls (permission tiers, human approval, argument rules, audit log, injection screening). Stopped 22 of 30 harmful actions from a fully fooled agent at about 1 ms overhead per call.
 - **[pqcheckup](https://github.com/Kumail786/pqcheckup)**: post-quantum readiness scanner for websites, SSH and code. CLI, GitHub Action, hosted app at [pqcheckup.com](https://pqcheckup.com) and an MCP server. On [PyPI](https://pypi.org/project/pqcheckup/).
 - **[jarvis](https://github.com/Kumail786/jarvis)**: a general-purpose AI operator for macOS that drives real apps and the browser.
 
